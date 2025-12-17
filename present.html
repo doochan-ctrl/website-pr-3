@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRESENT | OH DOO CHAN</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Noto+Sans+KR:wght@100;400;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: #000; color: #fff; font-family: 'Noto Sans KR', sans-serif; min-height: 100vh; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+        body::before { content: ""; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: url('https://www.transparenttextures.com/patterns/carbon-fibre.png'); opacity: 0.1; pointer-events: none; }
+
+        .container { width: 85%; max-width: 1100px; display: flex; align-items: center; justify-content: space-between; gap: 50px; z-index: 1; }
+        .text-side { flex: 1; text-align: left; }
+        .tag { font-family: 'Montserrat', sans-serif; font-size: 0.8rem; letter-spacing: 0.5em; color: #444; margin-bottom: 20px; display: block; }
+        h1 { font-family: 'Montserrat', sans-serif; font-size: clamp(3rem, 6vw, 5rem); line-height: 1; margin-bottom: 30px; }
+        p { font-size: 1rem; font-weight: 300; line-height: 1.8; color: #999; word-break: keep-all; }
+
+        /* 우측 비주얼: 코드 박스 */
+        .visual-side { flex: 0.8; background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); padding: 40px; border-radius: 4px; font-family: monospace; position: relative; }
+        .code-text { color: #666; font-size: 0.9rem; line-height: 1.6; }
+        .code-text b { color: #fff; font-weight: normal; }
+
+        .back-nav { position: absolute; bottom: 50px; width: 100%; text-align: center; }
+        .back-btn { text-decoration: none; color: #444; font-size: 0.7rem; letter-spacing: 0.3em; transition: 0.3s; border-bottom: 1px solid transparent; }
+        .back-btn:hover { color: #fff; border-color: #fff; }
+
+        @media (max-width: 900px) { .container { flex-direction: column; text-align: center; } .text-side { text-align: center; } .visual-side { display: none; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="text-side">
+            <span class="tag">02 / PRESENT</span>
+            <h1>DIGITAL<br>LOGIC.</h1>
+            <p>현재 <b>오두찬</b>은 단순한 코딩 학습을 넘어, 문제의 본질을 꿰뚫는 논리적 설계에 집중하고 있습니다. 당구대 위에서 완벽한 길을 찾아내듯, 이제는 데이터의 흐름과 시스템의 구조 안에서 최적의 해답을 찾아내는 개발자로 성장 중입니다.</p>
+        </div>
+        <div class="visual-side">
+            <div class="code-text">
+                &lt;script&gt;<br>
+                &nbsp;&nbsp;const <b>Developer</b> = {<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;name: "<b>OhDooChan</b>",<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;status: "<b>Learning</b>",<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;mindset: "<b>Absolute Logic</b>"<br>
+                &nbsp;&nbsp;};<br>
+                &lt;/script&gt;
+            </div>
+        </div>
+    </div>
+    <div class="back-nav"><a href="index.html" class="back-btn">RETURN TO ARCHIVE</a></div>
+</body>
+</html>

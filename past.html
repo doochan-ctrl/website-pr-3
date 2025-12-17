@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAST | OH DOO CHAN</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Noto+Sans+KR:wght@100;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* (위 스타일과 동일하게 유지 - 통일성) */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: #000; color: #fff; font-family: 'Noto Sans KR', sans-serif; min-height: 100vh; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+        body::before { content: ""; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: url('https://www.transparenttextures.com/patterns/carbon-fibre.png'); opacity: 0.1; pointer-events: none; }
+        .container { width: 85%; max-width: 1100px; display: flex; align-items: center; justify-content: space-between; gap: 50px; z-index: 1; }
+        .text-side { flex: 1; text-align: left; }
+        .tag { font-family: 'Montserrat', sans-serif; font-size: 0.8rem; letter-spacing: 0.5em; color: #444; margin-bottom: 20px; display: block; }
+        h1 { font-family: 'Montserrat', sans-serif; font-size: clamp(3rem, 6vw, 5rem); line-height: 1; margin-bottom: 30px; color: #ff0000; }
+        p { font-size: 1rem; font-weight: 300; line-height: 1.8; color: #999; word-break: keep-all; }
+        .visual-side { flex: 0.8; height: 300px; border-left: 1px solid #333; position: relative; display: flex; align-items: center; justify-content: center; }
+        .circle { width: 100px; height: 100px; border: 2px solid #ff0000; border-radius: 50%; opacity: 0.5; }
+        .line-art { position: absolute; width: 200px; height: 1px; background: #333; transform: rotate(45deg); }
+        .back-nav { position: absolute; bottom: 50px; width: 100%; text-align: center; }
+        .back-btn { text-decoration: none; color: #444; font-size: 0.7rem; letter-spacing: 0.3em; transition: 0.3s; border-bottom: 1px solid transparent; }
+        .back-btn:hover { color: #fff; border-color: #fff; }
+        @media (max-width: 900px) { .container { flex-direction: column; text-align: center; } .visual-side { display: none; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="text-side">
+            <span class="tag">01 / PAST</span>
+            <h1>PURE<br>ACCURACY.</h1>
+            <p>프로 당구선수로서 보낸 시간은 <b>오두찬</b>에게 1mm의 오차도 허용하지 않는 <b>지독한 집중력</b>을 선물했습니다. 당구대 위에서 경로를 계산하던 그 치열한 감각은 이제 복잡한 알고리즘을 설계하는 가장 강력한 무기가 되었습니다.</p>
+        </div>
+        <div class="visual-side">
+            <div class="circle"></div>
+            <div class="line-art" style="transform: rotate(-30deg);"></div>
+            <div class="line-art" style="transform: rotate(60deg);"></div>
+        </div>
+    </div>
+    <div class="back-nav"><a href="index.html" class="back-btn">RETURN TO ARCHIVE</a></div>
+</body>
+</html>

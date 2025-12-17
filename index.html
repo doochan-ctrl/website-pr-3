@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OH DOO CHAN | ARCHIVE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&family=Noto+Sans+KR:wght@100;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* 기본 설정 및 질감(Noise) 효과 */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body, html { 
+            height: 100%; 
+            background-color: #000; 
+            font-family: 'Noto Sans KR', sans-serif; 
+            overflow: hidden; 
+            color: #fff;
+        }
+
+        /* 배경 질감 (필름 노이즈 느낌) */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: url('https://www.transparenttextures.com/patterns/carbon-fibre.png'); /* 미세한 질감 */
+            opacity: 0.15;
+            pointer-events: none;
+            z-index: 10;
+        }
+
+        /* 메인 컨테이너: 3분할 */
+        .wrapper {
+            display: flex;
+            height: 100vh;
+            width: 100vw;
+        }
+
+        .section {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            text-align: center;
+            transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+            position: relative;
+            border-right: 1px solid rgba(255, 255, 255, 0.05);
+            text-decoration: none;
+            color: #fff;
+        }
+
+        /* 마우스 호버 시 확장 효과 */
+        .section:hover {
+            flex: 1.5;
+            background-color: rgba(255, 255, 255, 0.03);
+        }
+
+        /* 각 섹션 라벨 (숫자) */
+        .step-num {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.9rem;
+            letter-spacing: 0.3em;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        /* 제목 스타일 */
+        h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(1.5rem, 4vw, 3rem);
+            font-weight: 900;
+            letter-spacing: -0.02em;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        /* 본문 내용 (고딕체 통일) */
+        p {
+            font-size: 0.95rem;
+            font-weight: 300;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.6);
+            max-width: 280px;
+            word-break: keep-all;
+            opacity: 0; /* 평소엔 안 보이다가 호버 시 노출 */
+            transition: opacity 0.4s ease;
+        }
+
+        .section:hover p {
+            opacity: 1;
+        }
+
+        /* 구분선 애니메이션 */
+        .line {
+            width: 0;
+            height: 2px;
+            background: #fff;
+            margin: 20px 0;
+            transition: width 0.5s ease;
+        }
+
+        .section:hover .line {
+            width: 50px;
+        }
+
+        /* 이름 표기 */
+        .footer-name {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.7rem;
+            letter-spacing: 0.8em;
+            color: rgba(255, 255, 255, 0.2);
+            z-index: 20;
+            pointer-events: none;
+        }
+
+        /* 과거 섹션 포인트 */
+        .past:hover { border-bottom: 4px solid #ff0000; }
+        /* 현재 섹션 포인트 */
+        .present:hover { border-bottom: 4px solid #ffffff; }
+        /* 미래 섹션 포인트 */
+        .future:hover { border-bottom: 4px solid #00aaff; }
+
+    </style>
+</head>
+<body>
+
+    <div class="footer-name">OH DOO CHAN</div>
+
+    <div class="wrapper">
+        <a href="past.html" class="section past">
+            <span class="step-num">01 / PAST</span>
+            <h2>ACCURACY</h2>
+            <div class="line"></div>
+            <p>당구대 위에서 단 1mm의 오차도 허용하지 않던 집중력. 그 승부의 세계가 지금의 저를 만들었습니다.</p>
+        </a>
+
+        <a href="present.html" class="section present">
+            <span class="step-num">02 / PRESENT</span>
+            <h2>LOGIC</h2>
+            <div class="line"></div>
+            <p>현재 오두찬은 코드의 흐름을 설계하는 개발자 지망생입니다. 논리로 세상을 재구성하는 법을 배웁니다.</p>
+        </a>
+
+        <a href="future.html" class="section future">
+            <span class="step-num">03 / FUTURE</span>
+            <h2>IMPACT</h2>
+            <div class="line"></div>
+            <p>압도적인 기술력으로 세상에 강렬한 영감을 주는 1인 개발자, 혹은 핵심 엔지니어를 꿈꿉니다.</p>
+        </a>
+    </div>
+
+</body>
+</html>
